@@ -86,3 +86,4 @@ But what if you don't know what kind of website to "just build"? The following i
 * Recreate the title sequence of a favorite show or movie using CSS. (Example: [Stranger Things](https://github.com/wbobeirne/stranger-things))
 * A site with a historic or futuristic User Interface (or any other theme accordingly).
 * Participate in [Weird Web October](https://weirdweboctober.website)
+* Create a website using only certain HTML elements (such as [five randomly chosen ones](https://projects.gregoryhammond.ca/random-five-html-elements/))
